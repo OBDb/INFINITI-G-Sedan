@@ -1,4 +1,4 @@
-# Model make
+# INFINITI G Sedan
 
 > [!IMPORTANT]
 > **Shipping a product with OBDb data?** Get in touch before you launch: email
